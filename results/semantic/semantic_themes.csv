@@ -1,0 +1,5 @@
+﻿cluster_id,size,group_breakdown,top_keywords,representative_excerpt
+0,9,"{'llm_advantage': 5, 'overall_reason': 4}","available, multiple, 24, times, question multiple","Llm, it is easy to ask any Q without any hesitation , availablity, asking one question multiple times"
+1,46,"{'teacher_advantage': 17, 'llm_advantage': 15, 'overall_reason': 14}","teachers, llms, teacher, questions, better",Teachers do not explain concepts clearly LLMs provide more personalised answers and is available all the time
+2,2,{'teacher_advantage': 2},"face, conversation personalization, conversation, answers, face face",guidance face to face interaction
+3,3,"{'overall_reason': 2, 'teacher_advantage': 1}","simply better, simply, better",Both

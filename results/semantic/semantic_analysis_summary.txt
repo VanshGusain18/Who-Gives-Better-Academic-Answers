@@ -1,0 +1,6 @@
+Input dataset: data/real/real_responses_cleaned.csv
+Responses processed: 60 (skipped empty: 0)
+Model: sentence-transformers/all-MiniLM-L6-v2 | Embedding shape: (60, 384)
+Similarity range: [-0.1105, 0.8455] (median: 0.2386)
+Exploratory clusters: 4 (AgglomerativeClustering, cosine/average)
+Limitation: Small sample size (N=20 respondents); clusters are exploratory and require human interpretation.
