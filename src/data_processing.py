@@ -1,3 +1,4 @@
+import csv
 import html
 import re
 import pandas as pd
@@ -174,7 +175,7 @@ def preprocess_data(input_path, output_path):
             df[col_map["timestamp"]], errors="coerce", dayfirst=True
         )
 
-    df.to_csv(output_path, index=False, encoding="utf-8-sig")
+    df.to_csv(output_path, index=False, encoding="utf-8-sig", quoting=csv.QUOTE_ALL)
 
     print("Data preprocessing completed successfully!")
     print("-" * 40)
