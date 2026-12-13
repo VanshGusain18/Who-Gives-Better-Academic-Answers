@@ -1,0 +1,16 @@
+Dataset: data/real/real_responses_cleaned.csv (N = 36)
+Paired 1-7 Dimension Comparison (Mean Difference = LLM - Teacher):
+ - Accuracy: LLM=4.833 vs Teacher=4.278 (Diff=+0.556, favors LLM)
+ - Clarity of explanation: LLM=5.167 vs Teacher=4.25 (Diff=+0.917, favors LLM)
+ - Helpfulness for understanding concepts: LLM=5.361 vs Teacher=4.417 (Diff=+0.944, favors LLM)
+ - Practical usefulness: LLM=4.944 vs Teacher=4.25 (Diff=+0.694, favors LLM)
+ - Ease of understanding: LLM=5.167 vs Teacher=3.917 (Diff=+1.250, favors LLM)
+ - Trustworthiness: LLM=4.278 vs Teacher=4.611 (Diff=-0.333, favors Teacher)
+
+Wilcoxon Signed-Rank Tests (Holm-corrected):
+ - Accuracy: W=107.5, p=0.12109, p_holm=0.24218, r=0.338, sig=False
+ - Clarity of explanation: W=72.0, p=0.01281, p_holm=0.06405, r=0.557, sig=False
+ - Helpfulness for understanding concepts: W=68.0, p=0.01758, p_holm=0.07032, r=0.547, sig=False
+ - Practical usefulness: W=99.5, p=0.04907, p_holm=0.14721, r=0.433, sig=False
+ - Ease of understanding: W=56.0, p=0.00038, p_holm=0.00228, r=0.743, sig=True
+ - Trustworthiness: W=145.5, p=0.18494, p_holm=0.24218, r=0.283, sig=False

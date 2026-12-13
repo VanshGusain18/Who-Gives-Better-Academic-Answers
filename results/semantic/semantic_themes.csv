@@ -1,5 +1,5 @@
 ﻿cluster_id,size,group_breakdown,top_keywords,representative_excerpt
-0,9,"{'llm_advantage': 5, 'overall_reason': 4}","available, multiple, 24, times, question multiple","Llm, it is easy to ask any Q without any hesitation , availablity, asking one question multiple times"
-1,46,"{'teacher_advantage': 17, 'llm_advantage': 15, 'overall_reason': 14}","teachers, llms, teacher, questions, better",Teachers do not explain concepts clearly LLMs provide more personalised answers and is available all the time
-2,2,{'teacher_advantage': 2},"face, conversation personalization, conversation, answers, face face",guidance face to face interaction
-3,3,"{'overall_reason': 2, 'teacher_advantage': 1}","simply better, simply, better",Both
+0,91,"{'llm_advantage': 32, 'overall_reason': 30, 'teacher_advantage': 29}","teachers, available, llms, chatgpt, teacher","ChatGPT/LLMs are more useful than teachers when I need instant doubt clarification, step-by-step explanations, personalized notes, coding assistance, practice questions, or quick revision before exams. They are available 24/7, allow unlimited follow-up questions, and can adjust explanations according to my learning pace and understanding. They are especially helpful for self-study and learning difficult concepts in a simplified way."
+1,14,"{'overall_reason': 6, 'llm_advantage': 4, 'teacher_advantage': 4}","good, jsyanakyab, jdusjsjs8wj, gh, better",Good
+2,1,{'teacher_advantage': 1},N/A,They are not
+3,2,{'teacher_advantage': 2},"face, conversation personalization, conversation, answers, face face",guidance face to face interaction

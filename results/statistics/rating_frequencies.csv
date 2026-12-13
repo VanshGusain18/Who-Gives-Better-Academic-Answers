@@ -1,0 +1,13 @@
+Dimension,Source,Valid_N,Rating_1_Count,Rating_1_Pct,Rating_2_Count,Rating_2_Pct,Rating_3_Count,Rating_3_Pct,Rating_4_Count,Rating_4_Pct,Rating_5_Count,Rating_5_Pct,Rating_6_Count,Rating_6_Pct,Rating_7_Count,Rating_7_Pct
+Accuracy,LLM,36,0,0.0,6,16.7,2,5.6,2,5.6,13,36.1,8,22.2,5,13.9
+Accuracy,Teacher,36,2,5.6,6,16.7,3,8.3,7,19.4,9,25.0,5,13.9,4,11.1
+Clarity of explanation,LLM,36,1,2.8,4,11.1,4,11.1,3,8.3,4,11.1,7,19.4,13,36.1
+Clarity of explanation,Teacher,36,1,2.8,9,25.0,3,8.3,5,13.9,7,19.4,7,19.4,4,11.1
+Helpfulness for understanding concepts,LLM,36,0,0.0,3,8.3,6,16.7,2,5.6,4,11.1,6,16.7,15,41.7
+Helpfulness for understanding concepts,Teacher,36,3,8.3,4,11.1,6,16.7,3,8.3,7,19.4,8,22.2,5,13.9
+Practical usefulness,LLM,36,1,2.8,6,16.7,3,8.3,3,8.3,5,13.9,7,19.4,11,30.6
+Practical usefulness,Teacher,36,3,8.3,8,22.2,3,8.3,4,11.1,5,13.9,7,19.4,6,16.7
+Ease of understanding,LLM,36,1,2.8,4,11.1,3,8.3,3,8.3,4,11.1,11,30.6,10,27.8
+Ease of understanding,Teacher,36,2,5.6,7,19.4,6,16.7,6,16.7,8,22.2,6,16.7,1,2.8
+Trustworthiness,LLM,36,0,0.0,8,22.2,3,8.3,5,13.9,13,36.1,5,13.9,2,5.6
+Trustworthiness,Teacher,36,2,5.6,6,16.7,4,11.1,5,13.9,2,5.6,9,25.0,8,22.2

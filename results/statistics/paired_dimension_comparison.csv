@@ -1,0 +1,7 @@
+Dimension,Valid_N,LLM_Mean,LLM_SD,LLM_Median,LLM_IQR,Teacher_Mean,Teacher_SD,Teacher_Median,Teacher_IQR,Mean_Difference,Median_Difference,Higher_Mean_Source
+Accuracy,36,4.833,1.612,5.0,2.0,4.278,1.75,4.5,2.25,0.556,0.0,LLM
+Clarity of explanation,36,5.167,1.92,6.0,3.25,4.25,1.826,4.5,4.0,0.917,0.0,LLM
+Helpfulness for understanding concepts,36,5.361,1.807,6.0,3.25,4.417,1.903,5.0,3.0,0.944,1.0,LLM
+Practical usefulness,36,4.944,1.97,5.5,4.0,4.25,2.048,4.5,4.0,0.694,0.5,LLM
+Ease of understanding,36,5.167,1.828,6.0,3.0,3.917,1.628,4.0,2.25,1.25,1.0,LLM
+Trustworthiness,36,4.278,1.542,5.0,2.0,4.611,2.018,5.0,3.0,-0.333,-1.0,Teacher
