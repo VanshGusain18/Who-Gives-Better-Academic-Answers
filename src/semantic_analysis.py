@@ -3,8 +3,9 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
-from sklearn.cluster import AgglomerativeClustering
+from sklearn.cluster import AgglomerativeClustering, KMeans
 from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics import silhouette_score
 from sklearn.metrics.pairwise import cosine_similarity
 
 
@@ -156,21 +157,57 @@ def compute_similarity_analysis(responses_df, embeddings, top_k=10):
     }
 
 
-def run_exploratory_clustering(responses_df, embeddings, n_clusters=4):
-    """Run cautious exploratory AgglomerativeClustering on embeddings."""
+def filter_low_info_responses(responses_df, min_words=3):
+    """Separate very short or non-substantive responses without deleting them."""
+    word_counts = responses_df["text"].astype(str).str.split().str.len()
+    has_alpha = responses_df["text"].astype(str).str.contains(r"[A-Za-z]{2,}", regex=True)
+    substantive_mask = (word_counts >= min_words) & has_alpha
+
+    substantive_df = responses_df[substantive_mask].reset_index(drop=True)
+    low_info_df = responses_df[~substantive_mask].reset_index(drop=True)
+    return substantive_df, low_info_df
+
+
+def compare_clustering_methods(embeddings, random_state=42):
+    """Compare Agglomerative and K-Means configurations using cosine silhouette score."""
+    candidates = [
+        ("Agglomerative (average, k=4)", AgglomerativeClustering(n_clusters=4, metric="cosine", linkage="average")),
+        ("Agglomerative (ward, k=4)", AgglomerativeClustering(n_clusters=4, metric="euclidean", linkage="ward")),
+        ("K-Means (k=3)", KMeans(n_clusters=3, random_state=random_state, n_init=10)),
+        ("K-Means (k=4)", KMeans(n_clusters=4, random_state=random_state, n_init=10)),
+        ("K-Means (k=5)", KMeans(n_clusters=5, random_state=random_state, n_init=10)),
+        ("K-Means (k=6)", KMeans(n_clusters=6, random_state=random_state, n_init=10)),
+    ]
+    rows = []
+    for name, model in candidates:
+        labels = model.fit_predict(embeddings)
+        sil = round(float(silhouette_score(embeddings, labels, metric="cosine")), 4)
+        sizes = pd.Series(labels).value_counts().sort_index().to_dict()
+        max_pct = round(max(sizes.values()) / len(labels) * 100, 1)
+        rows.append({
+            "Method": name,
+            "Silhouette_Cosine": sil,
+            "Largest_Cluster_Pct": max_pct,
+            "Cluster_Sizes": str(sizes),
+        })
+    return pd.DataFrame(rows)
+
+
+def run_exploratory_clustering(responses_df, embeddings, n_clusters=4, random_state=42):
+    """Run K-Means clustering on L2-normalized embeddings and extract themes."""
     n = len(responses_df)
     if n < 4:
         raise ValueError(f"Too few responses ({n}) for exploratory clustering.")
 
     k = min(n_clusters, max(2, n // 5))
-    clustering = AgglomerativeClustering(
+    clustering = KMeans(
         n_clusters=k,
-        metric="cosine",
-        linkage="average",
+        random_state=random_state,
+        n_init=10,
     )
     labels = clustering.fit_predict(embeddings)
 
-    clustered_df = responses_df.copy()
+    clustered_df = responses_df.copy().reset_index(drop=True)
     clustered_df["cluster_id"] = labels
 
     # Extract top TF-IDF keywords and representative excerpts per cluster
@@ -199,6 +236,7 @@ def run_exploratory_clustering(responses_df, embeddings, n_clusters=4):
         theme_rows.append({
             "cluster_id": int(cid),
             "size": int(len(sub)),
+            "pct_of_substantive": round(len(sub) / n * 100, 1),
             "group_breakdown": sub["group"].value_counts().to_dict(),
             "top_keywords": ", ".join(keywords) if keywords else "N/A",
             "representative_excerpt": rep_text,

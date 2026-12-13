@@ -1,0 +1,20 @@
+﻿respondent_id,question_key,group,overall_preference,text
+R010,q29_teacher_situations,teacher_advantage,ChatGPT / LLM,Personal understanding
+R013,q27_overall_reason,overall_reason,Depends on the situation,Both
+R016,q28_llm_situations,llm_advantage,Depends on the situation,"fast,accurate,24*7 available"
+R020,q27_overall_reason,overall_reason,ChatGPT / LLM,Simply better.
+R028,q28_llm_situations,llm_advantage,ChatGPT / LLM,For exams.
+R029,q27_overall_reason,overall_reason,Depends on the situation,Gh
+R029,q28_llm_situations,llm_advantage,Depends on the situation,Kxdh
+R029,q29_teacher_situations,teacher_advantage,Depends on the situation,Vvj
+R030,q27_overall_reason,overall_reason,ChatGPT / LLM,Jdusjsjs8wj
+R030,q28_llm_situations,llm_advantage,ChatGPT / LLM,JsyanakYab
+R030,q29_teacher_situations,teacher_advantage,ChatGPT / LLM,Nsjsjsj
+R031,q27_overall_reason,overall_reason,ChatGPT / LLM,Good
+R031,q28_llm_situations,llm_advantage,ChatGPT / LLM,Good
+R031,q29_teacher_situations,teacher_advantage,ChatGPT / LLM,Good
+R035,q27_overall_reason,overall_reason,Depends on the situation,Teachers
+R035,q28_llm_situations,llm_advantage,Depends on the situation,24/7 availability
+R036,q27_overall_reason,overall_reason,ChatGPT / LLM,.
+R036,q28_llm_situations,llm_advantage,ChatGPT / LLM,.
+R036,q29_teacher_situations,teacher_advantage,ChatGPT / LLM,.

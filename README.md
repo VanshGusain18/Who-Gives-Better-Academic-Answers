@@ -1,6 +1,23 @@
 # Who Gives Better Academic Answers?
 ## ChatGPT/LLMs vs Teachers — Student Perception Study
 
+## Quick Start (VS Code / Local Python)
+
+1. **Create & activate virtual environment:**
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate   # macOS/Linux
+   pip install -r requirements.txt
+   ```
+2. **Run notebooks in order** (select `.venv` as the kernel in VS Code):
+   - `notebooks/01_data_processing.ipynb` → Cleans `data/real/real_responses.csv` into `data/real/real_responses_cleaned.csv`.
+   - `notebooks/02_nlp_analysis.ipynb` → Runs sentiment & TF-IDF on `Q27–Q29` → `results/sentiment/`.
+   - `notebooks/03_semantic_analysis.ipynb` → Runs embeddings, similarity & K-Means (`k=4`) → `results/semantic/`.
+   - `notebooks/04_statistical_analysis.ipynb` → Runs Wilcoxon signed-rank tests (Holm-corrected) & charts → `results/statistics/`.
+   - `notebooks/05_final_pipeline.ipynb` → Verifies all outputs and builds `results/final/integrated_findings.csv`.
+
+*(Synthetic data in `data/synthetic/` is strictly for pipeline testing; all research findings use `data/real/`.)*
+
 ## 1. Project Overview
 
 This project investigates undergraduate students' perceptions of teacher-given and LLM-generated academic explanations.
